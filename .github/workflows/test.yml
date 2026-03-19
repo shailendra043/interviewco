@@ -29,7 +29,15 @@ jobs:
       run: |
         python -m pip install --upgrade pip
         pip install -r requirements.txt
-        pip install pytest pytest-cov pytest-asyncio
+        pip install pytest pytest-cov pytest-asyncio flake8 mypy
+    
+    - name: Verify dependencies
+      run: |
+        python -c "import numpy; print(f'numpy: {numpy.__version__}')"
+        python -c "import loguru; print(f'loguru: {loguru.__version__}')"
+        python -c "import scipy; print(f'scipy: {scipy.__version__}')"
+        python -c "import pyaudio; print('pyaudio: ok')"
+        python -c "import openai; print(f'openai: {openai.__version__}')"
     
     - name: Lint with flake8
       run: |
