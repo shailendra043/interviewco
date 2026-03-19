@@ -16,7 +16,7 @@ anthropic==0.7.6
 mss==9.0.1
 pytesseract==0.3.10
 Pillow==10.0.0
-opencv-python==4.8.0.76
+opencv-python==4.8.1.78
 
 # UI & Display
 PyQt6==6.6.0
@@ -36,7 +36,7 @@ pywin32==305
 python-dotenv==1.0.0
 pydantic==2.4.2
 pyyaml==6.0.1
-requests==2.31.0
+requests==2.32.4
 
 # Logging & Monitoring
 loguru==0.7.2
