@@ -1,0 +1,52 @@
+# Audio Processing
+pyaudio==0.2.13
+scipy==1.11.4
+numpy==1.24.3
+
+# Speech Recognition
+openai-whisper==20231117
+google-cloud-speech==2.21.0
+
+# LLM APIs
+openai==1.3.5
+google-generativeai==0.3.0
+anthropic==0.7.6
+
+# Screen Capture & OCR
+mss==9.0.1
+pytesseract==0.3.10
+Pillow==10.0.0
+opencv-python==4.8.0.76
+
+# UI & Display
+PyQt6==6.6.0
+PyQtWebEngine==6.6.0
+
+# System Interaction
+pygetwindow==0.0.9
+pyautogui==0.9.53
+pynput==1.7.6
+psutil==5.9.5
+
+# Process Management (Windows)
+pywin32==305
+# On Linux/Mac: python-daemon==2.3.2
+
+# Configuration & Utilities
+python-dotenv==1.0.0
+pydantic==2.4.2
+pyyaml==6.0.1
+requests==2.31.0
+
+# Logging & Monitoring
+loguru==0.7.2
+
+# Testing
+pytest==7.4.2
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+
+# Development
+black==23.10.0
+flake8==6.1.0
+mypy==1.5.1
